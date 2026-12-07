@@ -1,6 +1,6 @@
 cask "shun" do
-  version "5.6.17"
-  sha256 "bd8c553e50177e065e154f3adf7c15f023350a20b14264421a0acda15e2efa0d"
+  version "6.0.0"
+  sha256 "20cdfde112038886502941851d3d10c6f9716cc085af76dff49c5245c3b7255c"
 
   url "https://github.com/yukimemi/shun/releases/download/v#{version}/shun_#{version}_universal.dmg"
   name "shun"
