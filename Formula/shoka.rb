@@ -7,20 +7,20 @@
 class Shoka < Formula
   desc "Repository workspace manager: jj-aware successor to ghq / rhq with a TUI dashboard"
   homepage "https://github.com/yukimemi/shoka"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yukimemi/shoka/releases/download/v0.30.0/shoka-aarch64-apple-darwin.tar.gz"
-      sha256 "03d2711dfb08d7853d8edf60312d5b37d78b7e9b73140596879b4dd4b18acc48"
+      url "https://github.com/yukimemi/shoka/releases/download/v0.31.0/shoka-aarch64-apple-darwin.tar.gz"
+      sha256 "97ad52484e01fccc67a544eca8e64bab29ca0b6efc631c318f0e545e15b1431d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/yukimemi/shoka/releases/download/v0.30.0/shoka-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "90f55a973c407febbe163d70d1db2f56afb8a4f45483e5d2bd88f0c96ec5552c"
+      url "https://github.com/yukimemi/shoka/releases/download/v0.31.0/shoka-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7b53e6ded5be3f0a2de8eb94ebad3bd02b3c4ba516197f958cf472659fdc262d"
     end
   end
 
